@@ -1,0 +1,99 @@
+{
+  "query": "How does Kurt Vonnegut's Slaughterhouse-Five treat the bombing of Dresden and time travel?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "16861_c0021",
+        "title": "Kurt Vonnegut",
+        "score": 0.03200204813108039,
+        "rrf_score": 0.03200204813108039,
+        "dense_rank": 3,
+        "bm25_rank": 2,
+        "snippet": "Slaughterhouse-Five After spending almost two years at the writer's workshop at the University of Iowa, teaching one course each term, Vonnegut was awarded a Guggenheim Fellowship for research in Germany. By the time he "
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "16861_c0022",
+        "title": "Kurt Vonnegut",
+        "score": 0.03177805800756621,
+        "rrf_score": 0.03177805800756621,
+        "dense_rank": 1,
+        "bm25_rank": 5,
+        "snippet": "Slaughterhouse-Five our deepest fears of automation and the bomb, our deepest political guilts, our fiercest hatreds and loves. No one else writes books on these subjects; they are inaccessible to normal novelists. The b"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "16861_c0032",
+        "title": "Kurt Vonnegut",
+        "score": 0.030679156908665108,
+        "rrf_score": 0.030679156908665108,
+        "dense_rank": 10,
+        "bm25_rank": 1,
+        "snippet": "War In the introduction to Slaughterhouse-Five, Vonnegut recounts meeting the film producer Harrison Starr at a party, who asked him whether his forthcoming book was an anti-war novel—\"Yes, I guess\", replied Vonnegut. St"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "16861_c0053",
+        "title": "Kurt Vonnegut",
+        "score": 0.030017921146953404,
+        "rrf_score": 0.030017921146953404,
+        "dense_rank": 2,
+        "bm25_rank": 12,
+        "snippet": "Further reading Craig, Cairns (1983), \"An Interview with Kurt Vonnegut\", in Hearn, Sheila G. (ed.), Cencrastus No. 13, Summer 1983, pp. 29–32, ISSN 0264-0856. Oltean-Cîmpean, A. A. (2016). \"Kurt Vonnegut's Humanism: An A"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "16861_c0008",
+        "title": "Kurt Vonnegut",
+        "score": 0.029877369007803793,
+        "rrf_score": 0.029877369007803793,
+        "dense_rank": 5,
+        "bm25_rank": 9,
+        "snippet": "World War II be bombed, however. According to Vonnegut, \"There were very few air-raid shelters in town and no war industries, just cigarette factories, hospitals, clarinet factories.\" On February 13, 1945, Dresden became"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "Kurt Vonnegut's Slaughterhouse-Five treats the bombing of Dresden by using a non-linear narrative structure, with many of its climactic moments, such as Billy Pilgrim's death in 1976, his kidnapping by aliens from the planet Tralfamadore nine years earlier, and the execution of Billy's friend Edgar Derby in the ashes of Dresden for stealing a teapot, disclosed in the novel's first pages [1]. The novel also incorporates time travel as a device to explore the impact of the bombing on the characters' lives [2].",
+    "raw_answer": "Kurt Vonnegut's Slaughterhouse-Five treats the bombing of Dresden by using a non-linear narrative structure, with many of its climactic moments, such as Billy Pilgrim's death in 1976, his kidnapping by aliens from the planet Tralfamadore nine years earlier, and the execution of Billy's friend Edgar Derby in the ashes of Dresden for stealing a teapot, disclosed in the novel's first pages [1]. The novel also incorporates time travel as a device to explore the impact of the bombing on the characters' lives [2].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "16861_c0021",
+        "title": "Kurt Vonnegut",
+        "rrf_score": 0.03200204813108039
+      },
+      {
+        "source_number": 2,
+        "chunk_id": "16861_c0022",
+        "title": "Kurt Vonnegut",
+        "rrf_score": 0.03177805800756621
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        1,
+        2
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "query": "What is Hemingway's Iceberg Theory of writing?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "9428_c0040",
+        "title": "Ernest Hemingway",
+        "score": 0.03278688524590164,
+        "rrf_score": 0.03278688524590164,
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "snippet": "Writing style used grammatical and stylistic structures from languages other than English. Critics Allen Josephs, Mimi Gladstein, and Jeffrey Herlihy-Mera have studied how Spanish influenced Hemingway's prose. He also of"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "9428_c0041",
+        "title": "Ernest Hemingway",
+        "score": 0.031754032258064516,
+        "rrf_score": 0.031754032258064516,
+        "dense_rank": 4,
+        "bm25_rank": 2,
+        "snippet": "Writing style language, in italics, as occurs in The Old Man and the Sea, or in English as literal translations. In general, he avoided complicated syntax. About 70 percent of the sentences are simple sentences without s"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "9428_c0042",
+        "title": "Ernest Hemingway",
+        "score": 0.030798389007344232,
+        "rrf_score": 0.030798389007344232,
+        "dense_rank": 7,
+        "bm25_rank": 3,
+        "snippet": "Writing style a \"multi-focal\" photographic reality. His iceberg theory of omission is the foundation on which he builds. The syntax, which lacks subordinating conjunctions, creates static sentences. The photographic \"sna"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "9428_c0043",
+        "title": "Ernest Hemingway",
+        "score": 0.030090497737556562,
+        "rrf_score": 0.030090497737556562,
+        "dense_rank": 5,
+        "bm25_rank": 8,
+        "snippet": "Writing style the Afternoon: \"In writing for a newspaper you told what happened ... but the real thing, the sequence of motion and fact which made the emotion and which would be as valid in a year or in ten years or, wit"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "17502121_c0002",
+        "title": "William Kent Krueger",
+        "score": 0.029827662395050816,
+        "rrf_score": 0.029827662395050816,
+        "dense_rank": 2,
+        "bm25_rank": 13,
+        "snippet": "Writing influences Krueger has said his favorite book is To Kill a Mockingbird. He grew up reading Ernest Hemingway, John Steinbeck, F. Scott Fitzgerald, and James T. Farrell. Most influential among these was Hemingway. "
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "Hemingway's Iceberg Theory of writing suggests that the writer should focus on the essential elements of a story, leaving much of the supporting structure and symbolism unspoken [1]. The theory implies that the writer should describe only the surface elements of a story, while the deeper meaning and emotions are left to the reader to infer [2].",
+    "raw_answer": "Hemingway's Iceberg Theory of writing suggests that the writer should focus on the essential elements of a story, leaving much of the supporting structure and symbolism unspoken [1]. The theory implies that the writer should describe only the surface elements of a story, while the deeper meaning and emotions are left to the reader to infer [2].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "9428_c0040",
+        "title": "Ernest Hemingway",
+        "rrf_score": 0.03278688524590164
+      },
+      {
+        "source_number": 2,
+        "chunk_id": "9428_c0041",
+        "title": "Ernest Hemingway",
+        "rrf_score": 0.031754032258064516
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        1,
+        2
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

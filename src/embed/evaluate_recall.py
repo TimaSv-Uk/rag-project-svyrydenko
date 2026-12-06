@@ -109,8 +109,11 @@ def main() -> None:
     collection = client.get_collection(name=COLLECTION)
 
     if args.ef_search > 0:
-        updated_meta = {**(collection.metadata or {}), "hnsw:ef_search": args.ef_search}
-        collection.modify(metadata=updated_meta)
+            updated_meta = {
+                k: v for k, v in (collection.metadata or {}).items() if k != "hnsw:space"
+            }
+            updated_meta["hnsw:ef_search"] = args.ef_search
+            collection.modify(metadata=updated_meta)
 
     print(f"Колекція: {COLLECTION} | Всього чанків у базі: {collection.count()}")
     print(f"Метадані індексу: {collection.metadata}")

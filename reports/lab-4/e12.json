@@ -1,0 +1,99 @@
+{
+  "query": "What is the Tralfamadorian view of time in Vonnegut's novel?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "16861_c0051",
+        "title": "Kurt Vonnegut",
+        "score": 0.03177805800756621,
+        "rrf_score": 0.03177805800756621,
+        "dense_rank": 5,
+        "bm25_rank": 1,
+        "snippet": "Tralfamadore A fictional planet called Tralfamadore is a recurring motif in Vonnegut's works. A planet by that name is referenced in The Sirens of Titan; God Bless You, Mr. Rosewater; Slaughterhouse-Five; Hocus Pocus; an"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "16861_c0044",
+        "title": "Kurt Vonnegut",
+        "score": 0.02668564312399929,
+        "rrf_score": 0.02668564312399929,
+        "dense_rank": 17,
+        "bm25_rank": 13,
+        "snippet": "Style and technique the label. Vonnegut's works have been labeled science fiction, satire and postmodern. He resisted such labels, but his works do contain common tropes in those genres. In his books, Vonnegut imagines a"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "16861_c0045",
+        "title": "Kurt Vonnegut",
+        "score": 0.01639344262295082,
+        "rrf_score": 0.01639344262295082,
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "snippet": "Style and technique rest of the quote and \"[t]his creates an integrated perspective that seeks out extratextual themes [like war and trauma] while thematizing the novel's textuality and inherent constructedness at one an"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "2822004_c0018",
+        "title": "Theresa Hak Kyung Cha",
+        "score": 0.016129032258064516,
+        "rrf_score": 0.016129032258064516,
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "snippet": "Additional works Duchamp's notion that calls \"what we see is only a souvenir, vague, imprecise, unfaithful of what it really is.\" Yet in her plan for the novel, Cha emphasizes the historical narrative more and addresses "
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "16861_c0046",
+        "title": "Kurt Vonnegut",
+        "score": 0.016129032258064516,
+        "rrf_score": 0.016129032258064516,
+        "dense_rank": null,
+        "bm25_rank": 2,
+        "snippet": "Economy Vonnegut was a vocal critic of American society, and this was reflected in his writings. Several key social themes recur in Vonnegut's works, such as wealth, the lack of it, and its unequal distribution among a s"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "In Slaughterhouse-Five, the Tralfamadorians view time as static and irreversible [1]. They believe that all moments exist simultaneously and that one can view the past, present, and future as a continuum [2].",
+    "raw_answer": "In Slaughterhouse-Five, the Tralfamadorians view time as static and irreversible [1]. They believe that all moments exist simultaneously and that one can view the past, present, and future as a continuum [2].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "16861_c0051",
+        "title": "Kurt Vonnegut",
+        "rrf_score": 0.03177805800756621
+      },
+      {
+        "source_number": 2,
+        "chunk_id": "16861_c0044",
+        "title": "Kurt Vonnegut",
+        "rrf_score": 0.02668564312399929
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        1,
+        2
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

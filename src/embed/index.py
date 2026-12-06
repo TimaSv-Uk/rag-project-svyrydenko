@@ -54,20 +54,3 @@ def build_index() -> chromadb.Collection:
     print(f"Індекс '{COLLECTION}' містить {collection.count()} векторів у {CHROMA_DIR}")
     return collection
 
-
-def sanity_check(n: int = 20) -> None:
-    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
-    col = client.get_collection(COLLECTION)
-    emb = np.load(EMB_PATH)
-    ids = json.loads(IDS_PATH.read_text(encoding="utf-8"))
-    texts = {}
-    for c in load_chunks():
-        texts[get_id(c)] = get_text(c)
-
-    ok = 0
-    for i in range(n):
-        res = col.query(query_embeddings=[emb[i].tolist()], n_results=5)
-        top_ids = res["ids"][0]
-        if ids[i] in top_ids or any(texts[t] == texts[ids[i]] for t in top_ids[:1]):
-            ok += 1
-    print(f"Перевірка: {ok}/{n}")

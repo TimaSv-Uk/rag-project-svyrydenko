@@ -1,0 +1,92 @@
+{
+  "query": "Which Hemingway novel is set during the Spanish Civil War?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "9428_c0019",
+        "title": "Ernest Hemingway",
+        "score": 0.03252247488101534,
+        "rrf_score": 0.03252247488101534,
+        "dense_rank": 2,
+        "bm25_rank": 1,
+        "snippet": "Spanish Civil War Hemingway had been following developments in Spain since early in his career and from 1931 it became clear that there would be another European war. Hemingway predicted war would happen in the late 1930"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "43220779_c0002",
+        "title": "Virginia Cowles",
+        "score": 0.029957522915269395,
+        "rrf_score": 0.029957522915269395,
+        "dense_rank": 3,
+        "bm25_rank": 11,
+        "snippet": "Spanish Civil War Cowles went to Spain in 1936, with the intention; becoming a war correspondent, despite her relative youth and lack of experience. Her coverage from Spain was notably different from that of many of her "
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "9428_c0000",
+        "title": "Ernest Hemingway",
+        "score": 0.028373015873015873,
+        "rrf_score": 0.028373015873015873,
+        "dense_rank": 20,
+        "bm25_rank": 3,
+        "snippet": "Ernest Miller Hemingway ( HEM-ing-way; July 21, 1899 – July 2, 1961) was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "9428_c0020",
+        "title": "Ernest Hemingway",
+        "score": 0.01639344262295082,
+        "rrf_score": 0.01639344262295082,
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "snippet": "Spanish Civil War the film. It was screened at the White House in July. In late August he returned to France and flew from Paris to Barcelona and then to Valencia. In September he visited the front in Belchite and then o"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "258775_c0005",
+        "title": "John Dos Passos",
+        "score": 0.016129032258064516,
+        "rrf_score": 0.016129032258064516,
+        "dense_rank": null,
+        "bm25_rank": 2,
+        "snippet": "Literary career the Defense of Leon Trotsky, commonly known as the \"Dewey Commission\", with other notable figures such as Sidney Hook, Reinhold Niebuhr, Norman Thomas, Edmund Wilson, and chairman John Dewey. It had been "
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "For Whom the Bell Tolls [3] is the Hemingway novel set during the Spanish Civil War.",
+    "raw_answer": "For Whom the Bell Tolls [3] is the Hemingway novel set during the Spanish Civil War.",
+    "cited_sources": [
+      {
+        "source_number": 3,
+        "chunk_id": "9428_c0000",
+        "title": "Ernest Hemingway",
+        "rrf_score": 0.028373015873015873
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        3
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

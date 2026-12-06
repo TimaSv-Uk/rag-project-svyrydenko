@@ -1,0 +1,83 @@
+{
+  "query": "What is the Cthulhu Mythos created by H. P. Lovecraft?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "6364408_c0008",
+        "title": "E. Hoffmann Price",
+        "score": 0.031754032258064516,
+        "rrf_score": 0.031754032258064516,
+        "dense_rank": 2,
+        "bm25_rank": 4,
+        "snippet": "References S. T. Joshi and David Schultz, An H. P. Lovecraft Encyclopedia, Hippocampus Press (New York), 2004. Lin Carter, Lovecraft: A Look Behind the Cthulhu Mythos, Ballantine Books (New York), 1974."
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "13509_c0002",
+        "title": "H. P. Lovecraft",
+        "score": 0.031544957774465976,
+        "rrf_score": 0.031544957774465976,
+        "dense_rank": 1,
+        "bm25_rank": 6,
+        "snippet": "was almost exclusively published in pulp magazines before his death. A scholarly revival of Lovecraft's work began in the 1970s, and he is now regarded as one of the most significant 20th-century authors of supernatural "
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "13509_c0015",
+        "title": "H. P. Lovecraft",
+        "score": 0.031009615384615385,
+        "rrf_score": 0.031009615384615385,
+        "dense_rank": 4,
+        "bm25_rank": 5,
+        "snippet": "Rejuvenation and tragedy being a talk in Boston presented by Lord Dunsany, whom Lovecraft had recently discovered and idolized. In early 1920, at an amateur writer convention, he met Frank Belknap Long, who ended up bein"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "13509_c0052",
+        "title": "H. P. Lovecraft",
+        "score": 0.030798389007344232,
+        "rrf_score": 0.030798389007344232,
+        "dense_rank": 7,
+        "bm25_rank": 3,
+        "snippet": "Legacy be modeled on H. P. Lovecraft in response to the author's views on race. After the World Fantasy Award dropped their connection to Lovecraft, The Atlantic commented that \"In the end, Lovecraft still wins—people wh"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "25056085_c0003",
+        "title": "J. Vernon Shea",
+        "score": 0.030158730158730156,
+        "rrf_score": 0.030158730158730156,
+        "dense_rank": 3,
+        "bm25_rank": 10,
+        "snippet": "Essays \"H. P. Lovecraft: The House and the Shadows.\" The Magazine of Fantasy and Science Fiction, May 1966. (Memoir of Lovecraft.) \"H.P.L. and Films\". 1972. Reprinted in In Search of Lovecraft, 1991. \"The Lovecraftian Sa"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "uncertain",
+    "attempts": 2,
+    "retried": true,
+    "answer": "Недостатньо підтверджених джерел для надійної відповіді: модель не змогла надати відповідь із коректними посиланнями на знайдені фрагменти контексту.",
+    "raw_answer": "The Cthulhu Mythos is a term coined by later authors to encompass H. P. Lovecraft's stories that share a commonality in the revelation of cosmic insignificance, initially realistic settings, and recurring entities and texts. These stories include the Dream Cycle, the Cthulhu Mythos, and other works such as \"The Outsider,\" \"The Nameless City,\" and \"The Call of Cthulhu.\" The Mythos also features Lovecraft's characters, setting, and themes, and has influenced many direct adaptations and spiritual successors.",
+    "cited_sources": [],
+    "validation": {
+      "is_valid": false,
+      "status": "uncertain",
+      "cited_numbers": [],
+      "invalid_numbers": [],
+      "reason": "Answer contains factual statements without any source citations [1]..[5]."
+    }
+  }
+}

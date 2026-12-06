@@ -1,0 +1,92 @@
+{
+  "query": "Who created the character Conan the Barbarian?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "26078_c0000",
+        "title": "Robert E. Howard",
+        "score": 0.03225806451612903,
+        "rrf_score": 0.03225806451612903,
+        "dense_rank": 2,
+        "bm25_rank": 2,
+        "snippet": "Robert Ervin Howard (January 22, 1906 – June 11, 1936) was an American author, known for writing pulp fiction in a diverse range of genres. He created the character Conan the Barbarian and is regarded as the father of th"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "26370_c0006",
+        "title": "Robert Jordan",
+        "score": 0.030886196246139225,
+        "rrf_score": 0.030886196246139225,
+        "dense_rank": 9,
+        "bm25_rank": 1,
+        "snippet": "Conan the Barbarian Tom Doherty at Tor Books obtained the rights to Conan the Barbarian and needed a novel very quickly. McDougal recommended Jordan because she knew he had written his first novel, Warriors of the Altaii"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "45075_c0019",
+        "title": "L. Sprague de Camp",
+        "score": 0.028790389395194696,
+        "rrf_score": 0.028790389395194696,
+        "dense_rank": 11,
+        "bm25_rank": 8,
+        "snippet": "Fantasy The Incomplete Enchanter (1941) (with Fletcher Pratt) – first of the de Camp/Pratt collaborations, including the earliest Harold Shea stories Land of Unreason (1942) (with Fletcher Pratt) – best of the non-series"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "7707584_c0002",
+        "title": "Leonard Carpenter",
+        "score": 0.02877846790890269,
+        "rrf_score": 0.02877846790890269,
+        "dense_rank": 10,
+        "bm25_rank": 9,
+        "snippet": "Awards Carpenter has been the recipient of the Writers of the Future award and the Origins Award for Best Game Related Fiction. Bibliography Conan novels Conan the Renegade (1986) Conan the Raider (1986) Conan the Warlor"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "1024993_c0001",
+        "title": "John C. Hocking",
+        "score": 0.02862400327131466,
+        "rrf_score": 0.02862400327131466,
+        "dense_rank": 13,
+        "bm25_rank": 7,
+        "snippet": "Writing career According to Hocking, he wrote his Conan novel Conan and the Emerald Lotus out of dissatisfaction with the Conan novels being published in the early 1990s, \"trying to put into the story all the things I th"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "Robert E. Howard created the character Conan the Barbarian [1].",
+    "raw_answer": "Robert E. Howard created the character Conan the Barbarian [1].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "26078_c0000",
+        "title": "Robert E. Howard",
+        "rrf_score": 0.03225806451612903
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        1
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

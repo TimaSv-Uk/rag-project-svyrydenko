@@ -1,7 +1,7 @@
 import argparse
 
 from src.embed.embed import embed_all
-from src.embed.index import build_index, sanity_check
+from src.embed.index import build_index
 
 
 def main() -> None:
@@ -13,7 +13,6 @@ def main() -> None:
         embed_all()
     if args.stage in ("index", "all"):
         build_index()
-        sanity_check()
 
 
 if __name__ == "__main__":

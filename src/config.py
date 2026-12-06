@@ -11,3 +11,7 @@ MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 COLLECTION = "american_novelists"
 EMBED_BATCH = 256
 ADD_BATCH = 4000
+
+DEFAULT_OLLAMA_MODEL = "qwen2.5:3b"
+
+from src.lab4_search.generator import DEFAULT_OLLAMA_MODEL

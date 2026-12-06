@@ -74,8 +74,8 @@ def main() -> None:
             f"{rank}. id={h['chunk_id']} | similarity={h['similarity']:.4f} "
             f"(dist={h['distance']:.4f}){title_part}"
         )
-        # if h["snippet"]:
-        #     print(f"   {h['snippet']}...")
+        if h["snippet"]:
+            print(f"   {h['snippet']}...")
 
 
 if __name__ == "__main__":

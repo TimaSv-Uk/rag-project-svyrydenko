@@ -1,0 +1,92 @@
+{
+  "query": "Which novel by F. Scott Fitzgerald portrays the American Dream through Jay Gatsby?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "12505972_c0039",
+        "title": "F. Scott Fitzgerald",
+        "score": 0.0315136476426799,
+        "rrf_score": 0.0315136476426799,
+        "dense_rank": 5,
+        "bm25_rank": 2,
+        "snippet": "Novels The Beautiful and Damned to be less ground-breaking than its predecessor, many recognized that the vast improvement in literary form and construction between his first and second novels augured great prospects for"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "12505972_c0048",
+        "title": "F. Scott Fitzgerald",
+        "score": 0.03055037313432836,
+        "rrf_score": 0.03055037313432836,
+        "dense_rank": 4,
+        "bm25_rank": 7,
+        "snippet": "Otherness Much of Fitzgerald's fiction is informed by his life experiences as a societal outsider. As a young boy growing up in the Midwest, he perpetually strained \"to meet the standard of the rich people of St. Paul an"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "12505972_c0013",
+        "title": "F. Scott Fitzgerald",
+        "score": 0.029236022193768675,
+        "rrf_score": 0.029236022193768675,
+        "dense_rank": 11,
+        "bm25_rank": 6,
+        "snippet": "New York City and the Jazz Age Fitzgerald worked on his second novel, The Beautiful and Damned, and the couple traveled to his home in St. Paul, Minnesota, to have the child. On October 26, 1921, Zelda gave birth to thei"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "12505972_c0016",
+        "title": "F. Scott Fitzgerald",
+        "score": 0.028991596638655463,
+        "rrf_score": 0.028991596638655463,
+        "dense_rank": 8,
+        "bm25_rank": 10,
+        "snippet": "Europe and The Great Gatsby In May 1924, Fitzgerald and his family moved abroad to Europe. He continued writing his third novel, which would eventually become his magnum opus The Great Gatsby. Fitzgerald had been plannin"
+      },
+      {
+        "rank": 5,
+        "source_number": 5,
+        "chunk_id": "12505972_c0055",
+        "title": "F. Scott Fitzgerald",
+        "score": 0.028594771241830064,
+        "rrf_score": 0.028594771241830064,
+        "dense_rank": 12,
+        "bm25_rank": 8,
+        "snippet": "Literary influence hailed The Great Gatsby as showcasing Fitzgerald's miraculous talent and triumphal literary technique. An editorial in The New York Times summarized the considerable influence of Fitzgerald upon contem"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "ok",
+    "attempts": 1,
+    "retried": false,
+    "answer": "The Great Gatsby portrays the American Dream through Jay Gatsby [1].",
+    "raw_answer": "The Great Gatsby portrays the American Dream through Jay Gatsby [1].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "12505972_c0039",
+        "title": "F. Scott Fitzgerald",
+        "rrf_score": 0.0315136476426799
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "ok",
+      "cited_numbers": [
+        1
+      ],
+      "invalid_numbers": [],
+      "reason": "All citations are valid and belong to retrieved chunks."
+    }
+  }
+}

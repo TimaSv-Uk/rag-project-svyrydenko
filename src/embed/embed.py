@@ -17,11 +17,11 @@ def load_chunks(path=CHUNKS_PATH) -> list[dict]:
 
 
 def get_text(chunk: dict) -> str:
-    return chunk.get("text") or chunk.get("content") or chunk.get("chunk_text") or ""
+    return chunk.get("text") or ""
 
 
 def get_id(chunk: dict) -> str:
-    return str(chunk.get("chunk_id") or chunk.get("id"))
+    return str(chunk.get("chunk_id"))
 
 
 def embed_all() -> None:
