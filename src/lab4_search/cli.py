@@ -1,4 +1,3 @@
-# src/lab4_search/cli.py
 from __future__ import annotations
 
 import argparse
@@ -6,11 +5,11 @@ import json
 from pathlib import Path
 from typing import Any
 
+from src.config import DEFAULT_OLLAMA_MODEL
 from src.lab4_search.bm25 import bm25_search
 from src.lab4_search.contract import generate_with_contract
 from src.lab4_search.dense import dense_search
 from src.lab4_search.hybrid import hybrid_search
-from src.config import DEFAULT_OLLAMA_MODEL
 
 
 def run_retrieval(
@@ -174,25 +173,6 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="Кількість чанків (3–5), які передаються у промпт генерації",
     )
     parser.add_argument(
-        "--temperature",
-        type=float,
-        default=0.1,
-        help="Температура генерації LLM",
-    )
-    parser.add_argument(
-        "--space",
-        type=str,
-        default="cosine",
-        choices=["cosine", "l2", "ip"],
-        help="Метрика простору Chroma для dense/hybrid пошуку",
-    )
-    parser.add_argument(
-        "--ef-search",
-        type=int,
-        default=200,
-        help="Параметр HNSW ef_search для Chroma",
-    )
-    parser.add_argument(
         "--output-json",
         type=Path,
         default=None,
@@ -217,9 +197,6 @@ def main() -> None:
         rrf_k=args.rrf_k,
         candidate_k=args.candidate_k,
         max_context_chunks=args.max_context_chunks,
-        temperature=args.temperature,
-        space=args.space,
-        ef_search=args.ef_search,
     )
 
     if args.output_json is not None:
