@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import pickle
 import re
 from functools import lru_cache

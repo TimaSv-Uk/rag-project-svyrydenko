@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from src.lab4_search.bm25 import bm25_search
 from src.lab4_search.dense import dense_search
 

@@ -1,0 +1,845 @@
+{
+  "summary": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "total_queries": 29,
+    "positive_queries": 25,
+    "negative_queries": 4,
+    "recall_at_5": 0.4567,
+    "valid_citation_rate": 0.84,
+    "negative_refusal_rate": 0.25
+  },
+  "results": [
+    {
+      "id": "e01",
+      "type": "simple",
+      "query": "What is the main theme of John Steinbeck's The Grapes of Wrath?",
+      "recall_at_k": 0.6667,
+      "gold_chunks": [
+        "15825_c0007",
+        "15825_c0008",
+        "15825_c0040"
+      ],
+      "retrieved_chunks": [
+        "15825_c0017",
+        "15825_c0029",
+        "15825_c0040",
+        "15825_c0038",
+        "15825_c0007"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 3,
+          "chunk_id": "15825_c0040",
+          "title": "John Steinbeck",
+          "rrf_score": 0.03149801587301587
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e02",
+      "type": "simple",
+      "query": "Which Steinbeck novel is set in Monterey and features Cannery Row?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "15825_c0010",
+        "15825_c0041"
+      ],
+      "retrieved_chunks": [
+        "15825_c0026",
+        "15825_c0003",
+        "15825_c0027",
+        "15825_c0013",
+        "15825_c0028"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "15825_c0026",
+          "title": "John Steinbeck",
+          "rrf_score": 0.03278688524590164
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e03",
+      "type": "simple",
+      "query": "Which William Faulkner novel is narrated partly by Benjy, a character with an intellectual disability?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "33718_c0009",
+        "33718_c0021"
+      ],
+      "retrieved_chunks": [
+        "33718_c0025",
+        "33718_c0016",
+        "33718_c0015",
+        "33718_c0024",
+        "33718_c0012"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "33718_c0012",
+          "title": "William Faulkner",
+          "rrf_score": 0.02797339593114241
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e04",
+      "type": "simple",
+      "query": "What is Yoknapatawpha County in William Faulkner's fiction?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "33718_c0000",
+        "33718_c0017"
+      ],
+      "retrieved_chunks": [
+        "33718_c0000",
+        "33718_c0017",
+        "33718_c0018",
+        "33718_c0023",
+        "33718_c0024"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 2,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "33718_c0000",
+          "title": "William Faulkner",
+          "rrf_score": 0.03252247488101534
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e05",
+      "type": "simple",
+      "query": "Which Hemingway novel is about a wounded veteran and the Lost Generation in Paris?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "9428_c0012",
+        "9428_c0013"
+      ],
+      "retrieved_chunks": [
+        "12505972_c0019",
+        "9428_c0000",
+        "9428_c0009",
+        "588965_c0002",
+        "9428_c0010"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "12505972_c0019",
+          "title": "F. Scott Fitzgerald",
+          "rrf_score": 0.032266458495966696
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e06",
+      "type": "simple",
+      "query": "Which Hemingway novel is set during the Spanish Civil War?",
+      "recall_at_k": 0.5,
+      "gold_chunks": [
+        "9428_c0019",
+        "9428_c0021"
+      ],
+      "retrieved_chunks": [
+        "9428_c0019",
+        "43220779_c0002",
+        "9428_c0000",
+        "9428_c0020",
+        "258775_c0005"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "9428_c0019",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.03252247488101534
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "43220779_c0002",
+          "title": "Virginia Cowles",
+          "rrf_score": 0.029957522915269395
+        },
+        {
+          "source_number": 3,
+          "chunk_id": "9428_c0000",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.028373015873015873
+        },
+        {
+          "source_number": 4,
+          "chunk_id": "9428_c0020",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "source_number": 5,
+          "chunk_id": "258775_c0005",
+          "title": "John Dos Passos",
+          "rrf_score": 0.016129032258064516
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e07",
+      "type": "simple",
+      "query": "What is Hemingway's Iceberg Theory of writing?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "9428_c0040",
+        "9428_c0041"
+      ],
+      "retrieved_chunks": [
+        "9428_c0040",
+        "9428_c0041",
+        "9428_c0042",
+        "9428_c0043",
+        "17502121_c0002"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "9428_c0040",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "9428_c0041",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.031754032258064516
+        },
+        {
+          "source_number": 3,
+          "chunk_id": "9428_c0042",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.030798389007344232
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e08",
+      "type": "simple",
+      "query": "Which novel by F. Scott Fitzgerald portrays the American Dream through Jay Gatsby?",
+      "recall_at_k": 0.5,
+      "gold_chunks": [
+        "12505972_c0016",
+        "12505972_c0047"
+      ],
+      "retrieved_chunks": [
+        "12505972_c0039",
+        "12505972_c0048",
+        "12505972_c0013",
+        "12505972_c0016",
+        "12505972_c0055"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "12505972_c0039",
+          "title": "F. Scott Fitzgerald",
+          "rrf_score": 0.0315136476426799
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e09",
+      "type": "simple",
+      "query": "Who created the character Conan the Barbarian?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "26078_c0017",
+        "26078_c0020"
+      ],
+      "retrieved_chunks": [
+        "26078_c0000",
+        "26370_c0006",
+        "45075_c0019",
+        "7707584_c0002",
+        "1024993_c0001"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "26078_c0000",
+          "title": "Robert E. Howard",
+          "rrf_score": 0.03225806451612903
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e10",
+      "type": "simple",
+      "query": "What is the Cthulhu Mythos created by H. P. Lovecraft?",
+      "recall_at_k": 0.3333,
+      "gold_chunks": [
+        "13509_c0000",
+        "13509_c0015",
+        "13509_c0035"
+      ],
+      "retrieved_chunks": [
+        "6364408_c0008",
+        "13509_c0002",
+        "13509_c0015",
+        "13509_c0052",
+        "25056085_c0003"
+      ],
+      "contract_valid": false,
+      "contract_status": "uncertain",
+      "attempts": 2,
+      "cited_sources": [],
+      "validation_reason": "Answer contains factual statements without any source citations [1]..[5]."
+    },
+    {
+      "id": "e11",
+      "type": "simple",
+      "query": "How does Kurt Vonnegut's Slaughterhouse-Five treat the bombing of Dresden and time travel?",
+      "recall_at_k": 0.6667,
+      "gold_chunks": [
+        "16861_c0008",
+        "16861_c0009",
+        "16861_c0021"
+      ],
+      "retrieved_chunks": [
+        "16861_c0021",
+        "16861_c0022",
+        "16861_c0032",
+        "16861_c0053",
+        "16861_c0008"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "16861_c0021",
+          "title": "Kurt Vonnegut",
+          "rrf_score": 0.03200204813108039
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e12",
+      "type": "simple",
+      "query": "What is the Tralfamadorian view of time in Vonnegut's novel?",
+      "recall_at_k": 0.3333,
+      "gold_chunks": [
+        "16861_c0016",
+        "16861_c0048",
+        "16861_c0051"
+      ],
+      "retrieved_chunks": [
+        "16861_c0051",
+        "16861_c0044",
+        "16861_c0045",
+        "2822004_c0018",
+        "16861_c0046"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "16861_c0051",
+          "title": "Kurt Vonnegut",
+          "rrf_score": 0.03177805800756621
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "16861_c0044",
+          "title": "Kurt Vonnegut",
+          "rrf_score": 0.02668564312399929
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e13",
+      "type": "simple",
+      "query": "What is Toni Morrison's novel Beloved about?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "43165_c0010",
+        "43165_c0011"
+      ],
+      "retrieved_chunks": [
+        "43165_c0010",
+        "43165_c0014",
+        "43165_c0015",
+        "43165_c0011",
+        "43165_c0000"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "43165_c0010",
+          "title": "Toni Morrison",
+          "rrf_score": 0.032018442622950824
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "43165_c0014",
+          "title": "Toni Morrison",
+          "rrf_score": 0.03177805800756621
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e14",
+      "type": "simple",
+      "query": "In what year did Toni Morrison win the Nobel Prize in Literature?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "43165_c0000",
+        "43165_c0012"
+      ],
+      "retrieved_chunks": [
+        "43165_c0016",
+        "43165_c0030",
+        "43165_c0013",
+        "43165_c0000",
+        "43165_c0012"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "43165_c0012",
+          "title": "Toni Morrison",
+          "rrf_score": 0.03007688828584351
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e15",
+      "type": "simple",
+      "query": "What is Ray Bradbury's Fahrenheit 451 about?",
+      "recall_at_k": 0.6667,
+      "gold_chunks": [
+        "26181_c0000",
+        "26181_c0009",
+        "26181_c0016"
+      ],
+      "retrieved_chunks": [
+        "26181_c0010",
+        "26181_c0016",
+        "26181_c0019",
+        "26181_c0000",
+        "26181_c0046"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "26181_c0010",
+          "title": "Ray Bradbury",
+          "rrf_score": 0.03177805800756621
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "26181_c0016",
+          "title": "Ray Bradbury",
+          "rrf_score": 0.031544957774465976
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e16",
+      "type": "simple",
+      "query": "What is the central idea of Ursula K. Le Guin's The Left Hand of Darkness?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "32037_c0010",
+        "32037_c0024"
+      ],
+      "retrieved_chunks": [
+        "32037_c0010",
+        "32037_c0024",
+        "32037_c0022",
+        "32037_c0000",
+        "32037_c0038"
+      ],
+      "contract_valid": false,
+      "contract_status": "uncertain",
+      "attempts": 2,
+      "cited_sources": [],
+      "validation_reason": "Answer contains factual statements without any source citations [1]..[5]."
+    },
+    {
+      "id": "e18",
+      "type": "simple",
+      "query": "Which Stephen King novel is about a telekinetic girl at her high school prom?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "26954_c0006"
+      ],
+      "retrieved_chunks": [
+        "26954_c0006",
+        "8223045_c0002",
+        "30571_c0005",
+        "26954_c0057",
+        "4683556_c0003"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "26954_c0006",
+          "title": "Stephen King",
+          "rrf_score": 0.031099324975891997
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e19",
+      "type": "simple",
+      "query": "What is the premise of Stephen King's The Shining?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "26954_c0006"
+      ],
+      "retrieved_chunks": [
+        "26954_c0040",
+        "26954_c0039",
+        "26954_c0022",
+        "26954_c0000",
+        "26954_c0007"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 2,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "26954_c0007",
+          "title": "Stephen King",
+          "rrf_score": 0.02844551282051282
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "e20",
+      "type": "simple",
+      "query": "What is The Wheel of Time series by Robert Jordan?",
+      "recall_at_k": 1.0,
+      "gold_chunks": [
+        "26370_c0000",
+        "26370_c0007"
+      ],
+      "retrieved_chunks": [
+        "26370_c0011",
+        "26370_c0007",
+        "26370_c0000",
+        "26370_c0012",
+        "537176_c0001"
+      ],
+      "contract_valid": false,
+      "contract_status": "uncertain",
+      "attempts": 2,
+      "cited_sources": [],
+      "validation_reason": "Answer contains factual statements without any source citations [1]..[5]."
+    },
+    {
+      "id": "e21",
+      "type": "simple",
+      "query": "What is the plot of Edgar Allan Poe's The Fall of the House of Usher?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "9549_c0019"
+      ],
+      "retrieved_chunks": [
+        "9549_c0036",
+        "9549_c0032",
+        "9549_c0031",
+        "9549_c0015",
+        "9549_c0000"
+      ],
+      "contract_valid": false,
+      "contract_status": "refusal",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "9549_c0000",
+          "title": "Edgar Allan Poe",
+          "rrf_score": 0.028594771241830064
+        }
+      ],
+      "validation_reason": "Model properly refused due to insufficient context."
+    },
+    {
+      "id": "c01",
+      "type": "complex",
+      "query": "Compare how Ernest Hemingway and F. Scott Fitzgerald portrayed the 1920s Lost Generation and the American Dream in Paris and Long Island.",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "12505972_c0016",
+        "12505972_c0047",
+        "9428_c0012",
+        "9428_c0013"
+      ],
+      "retrieved_chunks": [
+        "12505972_c0019",
+        "588965_c0002",
+        "1321154_c0003",
+        "12505972_c0044",
+        "9428_c0011"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "12505972_c0019",
+          "title": "F. Scott Fitzgerald",
+          "rrf_score": 0.03252247488101534
+        },
+        {
+          "source_number": 4,
+          "chunk_id": "12505972_c0044",
+          "title": "F. Scott Fitzgerald",
+          "rrf_score": 0.029857397504456328
+        },
+        {
+          "source_number": 5,
+          "chunk_id": "9428_c0011",
+          "title": "Ernest Hemingway",
+          "rrf_score": 0.027972027972027972
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "c02",
+      "type": "complex",
+      "query": "How do the settings and social focus differ between John Steinbeck's The Grapes of Wrath and Cannery Row?",
+      "recall_at_k": 0.25,
+      "gold_chunks": [
+        "15825_c0007",
+        "15825_c0008",
+        "15825_c0010",
+        "15825_c0041"
+      ],
+      "retrieved_chunks": [
+        "15825_c0017",
+        "15825_c0026",
+        "15825_c0029",
+        "15825_c0000",
+        "15825_c0008"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "15825_c0008",
+          "title": "John Steinbeck",
+          "rrf_score": 0.02946236559139785
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "c03",
+      "type": "complex",
+      "query": "Contrast the speculative science fiction elements used by Kurt Vonnegut in Slaughterhouse-Five and Ray Bradbury in Fahrenheit 451 to critique society.",
+      "recall_at_k": 0.5,
+      "gold_chunks": [
+        "16861_c0021",
+        "16861_c0051",
+        "26181_c0009",
+        "26181_c0016"
+      ],
+      "retrieved_chunks": [
+        "26181_c0016",
+        "16861_c0051",
+        "16861_c0028",
+        "16861_c0022",
+        "16861_c0044"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 2,
+      "cited_sources": [
+        {
+          "source_number": 5,
+          "chunk_id": "16861_c0044",
+          "title": "Kurt Vonnegut",
+          "rrf_score": 0.02889344262295082
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "c04",
+      "type": "complex",
+      "query": "What genres and pulp traditions distinguish H. P. Lovecraft's Cthulhu Mythos from Robert E. Howard's Conan stories?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "13509_c0015",
+        "13509_c0035",
+        "26078_c0017",
+        "26078_c0020"
+      ],
+      "retrieved_chunks": [
+        "367152_c0008",
+        "13509_c0002",
+        "6364408_c0008",
+        "9023768_c0000",
+        "25056085_c0003"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 1,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "367152_c0008",
+          "title": "Lin Carter",
+          "rrf_score": 0.032018442622950824
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "13509_c0002",
+          "title": "H. P. Lovecraft",
+          "rrf_score": 0.03177805800756621
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "c05",
+      "type": "complex",
+      "query": "How do Stephen King's The Shining and Toni Morrison's Beloved differently use haunting to explore trauma?",
+      "recall_at_k": 0.0,
+      "gold_chunks": [
+        "26954_c0006",
+        "43165_c0010",
+        "43165_c0011"
+      ],
+      "retrieved_chunks": [
+        "26954_c0040",
+        "26954_c0027",
+        "43165_c0015",
+        "26954_c0033",
+        "43165_c0016"
+      ],
+      "contract_valid": true,
+      "contract_status": "ok",
+      "attempts": 2,
+      "cited_sources": [
+        {
+          "source_number": 1,
+          "chunk_id": "26954_c0040",
+          "title": "Stephen King",
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "source_number": 2,
+          "chunk_id": "26954_c0027",
+          "title": "Stephen King",
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "source_number": 5,
+          "chunk_id": "43165_c0016",
+          "title": "Toni Morrison",
+          "rrf_score": 0.016129032258064516
+        }
+      ],
+      "validation_reason": "All citations are valid and belong to retrieved chunks."
+    },
+    {
+      "id": "n01",
+      "type": "negative",
+      "query": "What is the plot of George Orwell's dystopian novel Nineteen Eighty-Four?",
+      "refused": false,
+      "contract_status": "ok",
+      "answer": "George Orwell's dystopian novel Nineteen Eighty-Four [1] is set in a future totalitarian regime where the protagonist, Winston Smith, lives in a society controlled by the Party. The Party enforces a strict regime that monitors every aspect of citizens' lives, including their thoughts, through the use of the Thought Police. Winston, a low-ranking member of the Party, begins to question the regime and his own role in it, leading to a series of events that challenge his beliefs and the very fabric of his society. The novel explores themes of surveillance, propaganda, and the erosion of personal freedom, ultimately depicting a bleak vision of a future where truth is manipulated and dissent is suppressed."
+    },
+    {
+      "id": "n02",
+      "type": "negative",
+      "query": "How does Fyodor Dostoevsky explore guilt in Crime and Punishment?",
+      "refused": false,
+      "contract_status": "ok",
+      "answer": "Fyodor Dostoevsky explores guilt in Crime and Punishment through the character of Rodion Raskolnikov, who justifies his theft by rationalizing it as a means to an end [1]."
+    },
+    {
+      "id": "n03",
+      "type": "negative",
+      "query": "What are the technical specifications of the NVIDIA RTX 4090 graphics card?",
+      "refused": true,
+      "contract_status": "refusal",
+      "answer": "The provided context does not contain enough information to answer the question about the technical specifications of the NVIDIA RTX 4090 graphics card [1]."
+    },
+    {
+      "id": "n04",
+      "type": "negative",
+      "query": "Which Nobel Prize in Literature laureate won the award in 2025?",
+      "refused": false,
+      "contract_status": "ok",
+      "answer": "Saul Bellow won the Nobel Prize in Literature in 1976 [4]. Sinclair Lewis won the Nobel Prize in 1930 [5]. Sinclair Lewis won the Nobel Prize in 1930 [5]. There is no Nobel Prize in Literature laureate in 2025 mentioned in the provided context. [1], [2], [3], [4], [5]"
+    }
+  ]
+}

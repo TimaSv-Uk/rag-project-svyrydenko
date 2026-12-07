@@ -1,0 +1,81 @@
+{
+  "query": "What was Ernest Hemingway's exact blood pressure and cholesterol level in 1954?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 5,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "9428_c0026",
+        "title": "Ernest Hemingway",
+        "score": 0.032266458495966696,
+        "rrf_score": 0.032266458495966696,
+        "dense_rank": 3,
+        "bm25_rank": 1,
+        "snippet": "Cuba Hemingway said he \"was out of business as a writer\" from 1942 to 1945. In 1946 he married Mary, who had an ectopic pregnancy five months later. The Hemingway family suffered a series of accidents and health problems"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "9428_c0001",
+        "title": "Ernest Hemingway",
+        "score": 0.030309988518943745,
+        "rrf_score": 0.030309988518943745,
+        "dense_rank": 5,
+        "bm25_rank": 7,
+        "snippet": "for his 1940 novel For Whom the Bell Tolls, written in Havana, Cuba. During World War II, Hemingway was present with Allied troops as a journalist at the Normandy landings and the liberation of Paris. His novella The Old"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "9428_c0000",
+        "title": "Ernest Hemingway",
+        "score": 0.030309988518943745,
+        "rrf_score": 0.030309988518943745,
+        "dense_rank": 7,
+        "bm25_rank": 5,
+        "snippet": "Ernest Miller Hemingway ( HEM-ing-way; July 21, 1899 – July 2, 1961) was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he"
+      },
+      {
+        "rank": 4,
+        "source_number": 4,
+        "chunk_id": "9428_c0031",
+        "title": "Ernest Hemingway",
+        "score": 0.030117753623188408,
+        "rrf_score": 0.030117753623188408,
+        "dense_rank": 9,
+        "bm25_rank": 4,
+        "snippet": "Nobel Prize but eventually disregarded. In October 1956, he returned to Europe and visited ailing Basque writer Pío Baroja, who died a few weeks later. During the trip, Hemingway again became sick and was treated for a v"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "refusal",
+    "attempts": 1,
+    "retried": false,
+    "answer": "The provided context does not contain enough information to answer the question about Ernest Hemingway's exact blood pressure and cholesterol level in 1954 [1].",
+    "raw_answer": "The provided context does not contain enough information to answer the question about Ernest Hemingway's exact blood pressure and cholesterol level in 1954 [1].",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "9428_c0026",
+        "title": "Ernest Hemingway",
+        "rrf_score": 0.032266458495966696
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "refusal",
+      "cited_numbers": [
+        1
+      ],
+      "invalid_numbers": [],
+      "reason": "Model properly refused due to insufficient context."
+    }
+  }
+}

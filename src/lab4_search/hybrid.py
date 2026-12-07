@@ -1,6 +1,3 @@
-# src/lab4_search/hybrid.py
-from __future__ import annotations
-
 from typing import Any
 
 from src.lab4_search.bm25 import bm25_search

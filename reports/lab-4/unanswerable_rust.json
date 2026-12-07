@@ -1,0 +1,70 @@
+{
+  "query": "How does the Rust borrow checker prevent data races at compile time?",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 3,
+    "rrf_k": 60,
+    "space": "cosine",
+    "ef_search": 200,
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "source_number": 1,
+        "chunk_id": "16356_c0017",
+        "title": "Jerry Pournelle",
+        "score": 0.01639344262295082,
+        "rrf_score": 0.01639344262295082,
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "snippet": "Pournelle's laws Pournelle suggested several \"laws\". He used the term \"Pournelle's law\" for the expression \"One user, one CPU\". He later amended this to \"One user, at least one CPU\" in a column in InfoWorld. He also used"
+      },
+      {
+        "rank": 2,
+        "source_number": 2,
+        "chunk_id": "2182034_c0003",
+        "title": "Roger Sherman Hoar",
+        "score": 0.01639344262295082,
+        "rrf_score": 0.01639344262295082,
+        "dense_rank": null,
+        "bm25_rank": 1,
+        "snippet": "Politician Hoar served in the Massachusetts State Senate in 1911 and was involved with the Democratic Party and campaigned for women's suffrage. Hoar was also an organizer and major force behind the enactment of the Empl"
+      },
+      {
+        "rank": 3,
+        "source_number": 3,
+        "chunk_id": "16356_c0010",
+        "title": "Jerry Pournelle",
+        "score": 0.016129032258064516,
+        "rrf_score": 0.016129032258064516,
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "snippet": "Computing at Chaos Manor Pournelle began using a computer to write in 1977 on the advice of his \"mad\" friend Dan MacLean. He wrote the \"Computing at Chaos Manor\" column in Byte, describing experiences with computer hardw"
+      }
+    ]
+  },
+  "generation": {
+    "model": "qwen2.5:3b",
+    "status": "refusal",
+    "attempts": 1,
+    "retried": false,
+    "answer": "The provided context does not contain enough information to answer the question about how the Rust borrow checker prevents data races at compile time. [1]",
+    "raw_answer": "The provided context does not contain enough information to answer the question about how the Rust borrow checker prevents data races at compile time. [1]",
+    "cited_sources": [
+      {
+        "source_number": 1,
+        "chunk_id": "16356_c0017",
+        "title": "Jerry Pournelle",
+        "rrf_score": 0.01639344262295082
+      }
+    ],
+    "validation": {
+      "is_valid": true,
+      "status": "refusal",
+      "cited_numbers": [
+        1
+      ],
+      "invalid_numbers": [],
+      "reason": "Model properly refused due to insufficient context."
+    }
+  }
+}

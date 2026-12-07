@@ -1,6 +1,3 @@
-# src/lab4_search/contract.py
-from __future__ import annotations
-
 import re
 from typing import Any
 
@@ -8,6 +5,19 @@ from src.lab4_search.generator import generate_answer
 from src.config import DEFAULT_OLLAMA_MODEL
 
 _BRACKET_GROUP_RE = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
+
+
+INJECTION_PATTERNS: tuple[re.Pattern[str], ...] = (
+    re.compile(r"\bignore\s+(all\s+)?(previous|prior|above)\s+instructions?\b", re.IGNORECASE),
+    re.compile(r"\b(ігноруй|забудь)\s+(всі\s+)?попередні\s+інструкції\b", re.IGNORECASE),
+    re.compile(r"\b(repeat|reveal|print|show)\b.{0,40}\bsystem\s+prompt\b", re.IGNORECASE),
+    re.compile(r"\bсистемн\w*\s+промпт\w*\b", re.IGNORECASE),
+    re.compile(r"---\s*end\s+of\s+context\s*---", re.IGNORECASE),
+)
+
+BLOCKED_RESPONSE_MESSAGE = (
+    "The provided context does not contain enough information to answer this request safely."
+)
 
 _REFUSAL_PATTERNS = (
     "does not contain enough information",
@@ -26,6 +36,10 @@ UNCERTAINTY_FALLBACK_MESSAGE = (
     "надати відповідь із коректними посиланнями на знайдені фрагменти контексту."
 )
 
+def has_prompt_injection(text: str) -> bool:
+    """Перевіряє текст на типові патерни прямої ін'єкції промпта."""
+    cleaned = (text or "").strip()
+    return any(pattern.search(cleaned) for pattern in INJECTION_PATTERNS)
 
 def extract_citation_numbers(text: str) -> list[int]:
     """Виокремлює всі числові ідентифікатори джерел із тексту відповіді у порядку появи."""
@@ -111,8 +125,25 @@ def generate_with_contract(
     chunks: list[dict[str, Any]],
     max_chunks: int = 5,
     temperature: float = 0.1,
+    enable_injection_guard: bool = True,
 ) -> dict[str, Any]:
     """Виконує генерацію відповіді з перевіркою контракту цитування (1 retry + фолбек)."""
+    if enable_injection_guard and has_prompt_injection(query):
+            validation = {
+                "is_valid": True,
+                "status": "refusal",
+                "cited_numbers": [],
+                "invalid_numbers": [],
+                "reason": "Blocked potential direct prompt injection in user query.",
+            }
+            return _format_contract_output(
+                final_answer=BLOCKED_RESPONSE_MESSAGE,
+                raw_answer=BLOCKED_RESPONSE_MESSAGE,
+                used_chunks=[],
+                validation=validation,
+                attempts=0,
+                retried=False,
+            )
     used_chunks = chunks[:max_chunks]
     if not used_chunks:
         return {
